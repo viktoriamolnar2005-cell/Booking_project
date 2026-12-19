@@ -1,0 +1,208 @@
+.hero {
+    background: url('https://picsum.photos/1600/500?landscape') center/cover;
+    height: 400px;
+}
+
+.search-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.info-box {
+    background: #f8f9fa;
+}
+.filter-box {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 15px;
+
+    position: sticky;
+    top: 80px;
+
+    height: fit-content; /* EZ A KULCS */
+}
+.login-wrapper {
+    min-height: 70vh;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+}
+body{
+    background-color:#f5f5f5;
+}
+
+.booking-page{
+    min-height:80vh;
+}
+
+.booking-box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+}
+
+.form-control{
+    padding:10px;
+}
+
+.btn-success{
+    padding:12px;
+    font-weight:600;
+}
+.register-wrapper {
+    min-height: 80vh;
+}
+
+.register-box {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    width: 420px;
+}
+
+.dashboard-sidebar {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+
+    position: sticky;
+    top: 90px;
+
+    height: fit-content;
+}
+
+.dashboard-box {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.booking-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+
+    margin-bottom: 15px;
+}
+.upload-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+}
+.booking-full-card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 12px;
+
+    padding: 20px;
+    margin-bottom: 25px;
+
+    display: flex;
+    gap: 20px;
+
+    transition: 0.2s;
+}
+
+.booking-full-card:hover {
+    transform: translateY(-2px);
+}
+
+.booking-image {
+    width: 250px;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+.booking-content {
+    flex: 1;
+}
+
+.booking-badge {
+    height: fit-content;
+    font-size: 14px;
+}
+.house-manage-card {
+    background: white;
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: 0.2s;
+}
+
+.house-manage-card:hover {
+    transform: translateY(-3px);
+}
+
+.manage-house-image {
+    width: 100%;
+    height: 230px;
+
+    object-fit: cover;
+}
+.profile-image {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 4px solid #198754;
+}
+.confirmation-box {
+    background: white;
+    border-radius: 12px;
+
+    padding: 50px 30px;
+}
+
+.success-icon {
+    width: 90px;
+    height: 90px;
+
+    background: #198754;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 40px;
+
+    margin: 0 auto 25px auto;
+}
+
+.booking-confirm-image {
+    height: 100%;
+    object-fit: cover;
+}
+
+.booking-info-card {
+    background: #f8f9fa;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    height: 100%;
+}
+
+.price-box {
+    background: #f8f9fa;
+
+    padding: 20px;
+    border-radius: 10px;
+}
